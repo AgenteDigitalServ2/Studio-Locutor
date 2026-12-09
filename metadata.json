@@ -1,0 +1,10 @@
+{
+  "name": "StudioPro Mobile - Locução Profissional",
+  "description": "Estúdio de gravação de voz para locução profissional com processamento DSP em tempo real, gravação WAV 16/24-bit, teleprompter e análise acústica por IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
